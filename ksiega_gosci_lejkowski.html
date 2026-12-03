@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="UTF-8"><title>Księga gości – LEJKOWSKI</title>
+<style>body{font-family:"Times New Roman",serif;margin:18px}label{display:block;margin-top:10px}textarea{display:block}li{margin:8px 0}</style></head>
+<body><h2>Księga gości</h2>
+<form id="formularz"><label>Podpis:<input id="podpis" required maxlength="60"></label>
+<label>Wpis:<textarea id="wpis" rows="4" cols="40" required maxlength="500"></textarea></label>
+<p><button type="submit">Dodaj wpis</button> <button type="reset">Wyczyść</button></p></form>
+<h3>Wpisy</h3><ol id="wpisy"></ol>
+<p><a href="index.html" target="_top">Powrót do strony głównej</a></p>
+<script>
+(function(){var key='lejkowski_ksiega_gosci';var list=document.getElementById('wpisy');
+function load(){list.textContent='';var arr=[];try{arr=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}arr.forEach(function(x){var li=document.createElement('li');var b=document.createElement('b');b.textContent=x.podpis+': ';li.appendChild(b);li.appendChild(document.createTextNode(x.wpis));list.appendChild(li)});if(!arr.length){var li=document.createElement('li');li.textContent='Brak wpisów. Możesz dodać pierwszy.';list.appendChild(li)}}
+document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();var arr=[];try{arr=JSON.parse(localStorage.getItem(key)||'[]')}catch(err){}arr.push({podpis:document.getElementById('podpis').value,wpis:document.getElementById('wpis').value});localStorage.setItem(key,JSON.stringify(arr));this.reset();load()});load()})();
+</script></body></html>

@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="UTF-8"><title>Statystyka – LEJKOWSKI</title></head>
+<body style="font-family:'Times New Roman',serif;margin:18px">
+<h2>Statystyka odwiedzin</h2>
+<p>Licznik zapisuje liczbę odwiedzin w pamięci lokalnej tej przeglądarki. Wartość może być inna na innym urządzeniu lub w innej przeglądarce.</p>
+<p>Liczba odwiedzin zapisanych w tej przeglądarce: <strong id="licznik">0</strong></p>
+<p><a href="https://www.stat4u.pl/" target="_blank" rel="noopener">Otwórz serwis Stat4U</a> – zewnętrzny serwis do założenia statystyk.</p>
+<script>try{document.getElementById('licznik').textContent=localStorage.getItem('lejkowski_licznik_odwiedzin')||'0'}catch(e){document.getElementById('licznik').textContent='brak dostępu do pamięci przeglądarki'}</script>
+<a href="index.html" target="_top">Powrót do strony głównej</a>
+</body></html>

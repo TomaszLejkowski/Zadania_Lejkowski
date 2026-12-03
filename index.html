@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="LEJKOWSKI">
+<title>LEJKOWSKI – strona główna</title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:12px;background:#f4f4f4;font-family:"Times New Roman",serif;color:#111}
+.uklad{width:100%;max-width:1250px;height:850px;margin:0 auto;border:2px solid #333;border-collapse:collapse;background:#fff}
+.uklad td{border:1px solid #777;padding:6px}
+.naglowek{height:115px;background:#fff}
+.stopka{height:105px;background:#eee}
+.lewe{width:18%;vertical-align:top;background:#f2f2f2}
+.glowny{width:64%;vertical-align:top}
+.prawe{width:18%;vertical-align:top;background:#f8f8f8}
+iframe{display:block;width:100%;border:0}
+#ramka_logo{height:105px;overflow:hidden}
+#ramka_glowna{height:620px}
+#ramka_menu{height:620px}
+#ramka_stopka{height:95px;overflow:hidden}
+.lewe h3,.prawe h3{text-align:center;margin:8px 0}
+.lewe a{display:block;margin:12px 4px;padding:7px;border:1px solid #777;background:white;color:#000}
+.lewe a:hover{background:#dcecff}
+@media(max-width:760px){.uklad{height:auto}.lewe,.prawe{width:auto}.glowny{width:auto}#ramka_glowna{height:600px}#ramka_menu{height:420px}.uklad td{display:block;width:100%}.naglowek,.stopka{display:table-cell}}
+</style>
+</head>
+<body>
+<table class="uklad">
+<tr><td colspan="3" class="naglowek"><iframe id="ramka_logo" src="logo_lejkowski.html" name="naglowek" scrolling="no" title="Nagłówek strony"></iframe></td></tr>
+<tr>
+<td class="lewe"><h3>Menu lewe</h3>
+<a href="https://www.zse.gda.pl/" target="obszar_glowny">Strona Zespołu Szkół Energetycznych</a>
+<a href="https://www.kuratorium.gda.pl/" target="obszar_glowny">Kuratorium Oświaty w Gdańsku</a>
+</td>
+<td class="glowny"><iframe id="ramka_glowna" src="glowny_lejkowski.html" name="obszar_glowny" scrolling="no" title="Obszar główny"></iframe></td>
+<td class="prawe"><iframe id="ramka_menu" src="prawe_menu_lejkowski.html" name="prawe_menu" title="Menu graficzne"></iframe></td>
+</tr>
+<tr><td colspan="3" class="stopka"><iframe id="ramka_stopka" src="stopka_lejkowski.html" name="stopka" scrolling="no" title="Stopka strony"></iframe></td></tr>
+</table>
+</body></html>
